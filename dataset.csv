@@ -1,0 +1,11 @@
+text,label
+"Congratulations you have won a free lottery prize click now",spam
+"Urgent your bank account will be blocked verify immediately",spam
+"Free gift card available claim your reward",spam
+"Limited time offer buy now",spam
+"You are selected for a cash prize click here",spam
+"Meeting scheduled tomorrow at 10am",ham
+"Please find the attached project report",ham
+"Let us meet for lunch today",ham
+"Your interview is scheduled for next week",ham
+"Can you send me the notes",ham
